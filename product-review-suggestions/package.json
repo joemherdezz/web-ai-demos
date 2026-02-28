@@ -13,6 +13,6 @@
     "@mediapipe/tasks-genai": "^0.10.14"
   },
   "devDependencies": {
-    "parcel": "^2.12.0"
+    "parcel": "^2.16.4"
   }
 }
